@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "axedouble",
+  "version": "1.0.0",
+  "name": "Axe Double Click",
+  "description": "One left click with an axe on an entity attacks twice.",
+  "environment": "client",
+  "entrypoints": { "modmenu": ["dev.axedouble.ModMenuIntegration"] },
+  "mixins": ["axedouble.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11" },
+  "suggests": { "modmenu": "*" }
+}
